@@ -54,8 +54,8 @@ jobs:
           distribution: oracle
           java-version: 21
 
-      - uses: gradle/actions/wrapper-validation@v6.4.1
-      - uses: gradle/actions/setup-gradle@v6.4.1
+      - uses: gradle/actions/wrapper-validation@v6.5.0
+      - uses: gradle/actions/setup-gradle@v6.5.0
 
       # The release PR is created with GITHUB_TOKEN, which does not trigger the Build workflow on it.
       # Check the build here once more before publishing.
